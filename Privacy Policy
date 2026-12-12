@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#214F44">
+  <title>Privacy Policy | AadharPe EMI Loan Calculator</title>
+  <style>
+    :root {
+      --brand: #214F44;
+      --brand-dark: #173b33;
+      --brand-soft: #eaf2ef;
+      --ink: #1c2925;
+      --muted: #66736e;
+      --line: #e5ebe8;
+      --surface: #ffffff;
+      --page: #f4f7f5;
+      --radius: 18px;
+      --shadow: 0 18px 55px rgba(25, 54, 44, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 16px/1.75 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      background: var(--brand);
+      color: #fff;
+      padding: 17px 24px;
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .app-mark {
+      width: 42px; height: 42px;
+      display: grid; place-items: center;
+      border: 1px solid rgba(255,255,255,.28);
+      border-radius: 13px;
+      background: rgba(255,255,255,.12);
+      font-size: 20px; font-weight: 800;
+      letter-spacing: -1px;
+    }
+    .brand-name { font-size: 15px; font-weight: 700; line-height: 1.25; }
+    .brand-sub { display: block; margin-top: 3px; color: rgba(255,255,255,.72); font-size: 12px; font-weight: 500; }
+    .page-wrap { max-width: 1080px; margin: 42px auto 64px; padding: 0 22px; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 42px;
+      border-radius: 24px;
+      color: #fff;
+      background: linear-gradient(120deg, var(--brand-dark), var(--brand) 68%, #367765);
+      box-shadow: var(--shadow);
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 260px; height: 260px;
+      right: -75px; top: -115px; border: 1px solid rgba(255,255,255,.15);
+      border-radius: 50%; box-shadow: 0 0 0 35px rgba(255,255,255,.035), 0 0 0 70px rgba(255,255,255,.025);
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 11px; border-radius: 999px;
+      background: rgba(255,255,255,.13); color: #e4f1ec;
+      font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    }
+    h1 { margin: 15px 0 8px; font-size: clamp(32px, 5vw, 46px); line-height: 1.15; letter-spacing: -.04em; }
+    .hero p { max-width: 690px; margin: 0; color: rgba(255,255,255,.82); font-size: 16px; }
+    .layout { display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 24px; margin-top: 25px; align-items: start; }
+    .toc, .policy { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+    .toc { position: sticky; top: 22px; padding: 22px 18px; }
+    .toc-title { margin: 0 0 12px; color: var(--muted); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .toc a { display: block; padding: 7px 10px; border-radius: 9px; color: #52615b; font-size: 13px; font-weight: 600; }
+    .toc a:hover { background: var(--brand-soft); color: var(--brand); text-decoration: none; }
+    .policy { padding: 34px 38px; }
+    .intro-note {
+      margin-bottom: 28px; padding: 17px 19px;
+      border: 1px solid #dce9e3; border-radius: 13px;
+      background: #f5faf7; color: #43554d;
+    }
+    .intro-note strong { color: var(--brand-dark); }
+    section { padding: 23px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+    section:first-of-type { padding-top: 0; }
+    section:last-of-type { border-bottom: 0; padding-bottom: 0; }
+    h2 { display: flex; align-items: center; gap: 11px; margin: 0 0 11px; color: var(--brand-dark); font-size: 20px; line-height: 1.35; letter-spacing: -.02em; }
+    .section-number {
+      flex: 0 0 30px; width: 30px; height: 30px; display: grid; place-items: center;
+      border-radius: 9px; background: var(--brand-soft); color: var(--brand);
+      font-size: 12px; font-weight: 800;
+    }
+    p { margin: 9px 0; color: #52615b; }
+    ul { margin: 10px 0 8px; padding-left: 22px; color: #52615b; }
+    li { margin: 6px 0; padding-left: 3px; }
+    .service-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 15px 0 0; padding: 0; list-style: none; }
+    .service-list li { margin: 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 11px; background: #fbfcfb; }
+    .service-list a { font-size: 14px; }
+    .contact-card { margin-top: 14px; padding: 18px; border-radius: 13px; background: var(--brand-soft); }
+    .contact-card p { margin: 3px 0; color: var(--brand-dark); }
+    footer { padding: 25px 10px 0; text-align: center; color: #87938d; font-size: 13px; }
+    @media (max-width: 760px) {
+      .page-wrap { margin: 22px auto 40px; padding: 0 14px; }
+      .hero { padding: 30px 24px; border-radius: 19px; }
+      .layout { grid-template-columns: 1fr; gap: 15px; }
+      .toc { position: static; padding: 16px; }
+      .toc nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; }
+      .policy { padding: 24px 21px; }
+      .service-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 390px) {
+      .toc nav { grid-template-columns: 1fr; }
+      .hero { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="app-mark" aria-hidden="true">A</div>
+      <div class="brand-name">AadharPe EMI Loan Calculator<span class="brand-sub">Privacy &amp; data protection</span></div>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="hero">
+      <span class="eyebrow">Your privacy matters</span>
+      <h1>Privacy Policy</h1>
+      <p>This policy explains how information may be collected, used, and protected when you use AadharPe EMI Loan Calculator.</p>
+    </div>
+
+    <div class="layout">
+      <aside class="toc" aria-label="Privacy policy contents">
+        <p class="toc-title">On this page</p>
+        <nav>
+          <a href="#overview">Overview</a>
+          <a href="#collection">Information collection</a>
+          <a href="#third-party">Third-party services</a>
+          <a href="#logs">Log data</a>
+          <a href="#cookies">Cookies</a>
+          <a href="#providers">Service providers</a>
+          <a href="#security">Security</a>
+          <a href="#links">External links</a>
+          <a href="#children">Children's privacy</a>
+          <a href="#changes">Policy changes</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </aside>
+
+      <article class="policy">
+        <div class="intro-note" id="overview">
+          <strong>About this app:</strong> AadharPe EMI Loan Calculator is provided free of charge and is supported by advertising. The Service is intended to be used as is. By using the Service, you agree to the collection and use of information as described in this Privacy Policy.
+        </div>
+
+        <section id="collection">
+          <h2><span class="section-number">01</span> Information Collection and Use</h2>
+          <p>For a better experience while using our Service, we may request certain personally identifiable information. Any information collected is used only to improve the application and provide better services.</p>
+          <p>The app also uses trusted third-party services that may collect information used to identify you.</p>
+        </section>
+
+        <section id="third-party">
+          <h2><span class="section-number">02</span> Third-Party Services</h2>
+          <p>Our app uses the following third-party services. These providers may process information in accordance with their own privacy policies:</p>
+          <ul class="service-list">
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
+            <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google AdMob</a></li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Analytics for Firebase</a></li>
+            <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Crashlytics</a></li>
+            <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          </ul>
+        </section>
+
+        <section id="logs">
+          <h2><span class="section-number">03</span> Log Data</h2>
+          <p>Whenever you use our Service, if an error occurs in the application, we collect Log Data through third-party products.</p>
+          <p>This information may include:</p>
+          <ul>
+            <li>Device IP Address</li>
+            <li>Device Name</li>
+            <li>Operating System Version</li>
+            <li>App Configuration</li>
+            <li>Time and Date of Usage</li>
+            <li>Diagnostic Information</li>
+            <li>Other Statistics</li>
+          </ul>
+        </section>
+
+        <section id="cookies">
+          <h2><span class="section-number">04</span> Cookies</h2>
+          <p>This Service does not directly use cookies. However, third-party SDKs or libraries used by the app may use cookies or similar technologies to improve their services.</p>
+          <p>You can choose to accept or refuse cookies through your device settings.</p>
+        </section>
+
+        <section id="providers">
+          <h2><span class="section-number">05</span> Service Providers</h2>
+          <p>We may employ third-party companies and individuals to:</p>
+          <ul>
+            <li>Provide and maintain our Service</li>
+            <li>Perform services on our behalf</li>
+            <li>Analyze usage of our application</li>
+            <li>Improve app performance and stability</li>
+          </ul>
+          <p>These third parties may have access to information required to perform their assigned tasks but are obligated not to disclose or use it for any other purpose.</p>
+        </section>
+
+        <section id="security">
+          <h2><span class="section-number">06</span> Security</h2>
+          <p>We value your trust in providing your information and strive to use commercially acceptable means to protect it. However, no method of electronic transmission or storage is 100% secure, and we cannot guarantee absolute security.</p>
+        </section>
+
+        <section id="links">
+          <h2><span class="section-number">07</span> Links to Other Websites</h2>
+          <p>Our application may contain links to external websites. If you click on a third-party link, you will be directed to that website. We strongly recommend reviewing the Privacy Policy of every website you visit.</p>
+          <p>We have no control over external websites and assume no responsibility for their content or privacy practices.</p>
+        </section>
+
+        <section id="children">
+          <h2><span class="section-number">08</span> Children's Privacy</h2>
+          <p>Our Service does not knowingly collect personally identifiable information from children under the age of 13.</p>
+          <p>If you believe that a child has provided us with personal information, please contact us immediately so we can remove such information.</p>
+        </section>
+
+        <section id="changes">
+          <h2><span class="section-number">09</span> Changes to This Privacy Policy</h2>
+          <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated revision date.</p>
+        </section>
+
+        <section id="contact">
+          <h2><span class="section-number">10</span> Contact Us</h2>
+          <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please contact us at:</p>
+          <div class="contact-card">
+            <p><strong>Email</strong></p>
+            <p><a href="mailto:salvinpaulo@gmail.com">salvinpaulo@gmail.com</a></p>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <footer>© 2026 AadharPe EMI Loan Calculator. All Rights Reserved.</footer>
+  </main>
+</body>
+</html>
